@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wird-al-muslim.surge.sh/sitemap.xml

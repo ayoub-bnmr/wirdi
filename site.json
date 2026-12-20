@@ -1,0 +1,37 @@
+{
+  "name": "Wirdi",
+  "tagline": "وردك اليومي: أدعية من القرآن، أذكار الصباح والمساء، وأساسيات الصلاة، مع مصدر كل دعاء.",
+  "base_url": "https://wird-al-muslim.surge.sh",
+  "default_lang": "ar",
+  "dir": "rtl",
+  "publisher": "Ayoub Bnmr",
+  "goatcounter": "https://wirdi.goatcounter.com/count",
+  "default_image": "assets/share.jpg",
+  "label_home": "الرئيسية",
+  "label_updated": "آخر تحديث",
+  "label_checked_sep": " · ",
+  "csp": "default-src 'self'; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "nav": [
+    {
+      "slug": "duas",
+      "label": "أدعية"
+    },
+    {
+      "slug": "salat",
+      "label": "الصلاة"
+    },
+    {
+      "slug": "fr",
+      "label": "Français"
+    },
+    {
+      "slug": "en",
+      "label": "English"
+    }
+  ],
+  "ads": {
+    "top": "",
+    "bottom": ""
+  },
+  "notfound": "<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\"><title>الصفحة غير موجودة | وردي</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><main class=\"wrap\"><h1>الصفحة غير موجودة</h1><p>عد إلى <a href=\"/\">الصفحة الرئيسية</a>.</p></main></body></html>"
+}
