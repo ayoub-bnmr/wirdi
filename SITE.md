@@ -23,7 +23,7 @@ Always rebuild with `python3 scripts/build.py` and deploy from a copy with `cont
 
 ## Unfinished, and what to do next
 
-- No adhkar page, deliberately: hadith text and collection numbers have not been verified. If one is added, it must carry collection, book and number, checked against the text.
+- No adhkar page, deliberately: hadith text and collection numbers have not been verified. If one is added, it must carry collection, book and number, checked against the text. Note from 20 Dec: sunnah.com serves the English translation only through a plain page fetch (sunnah.com/muslim:2723b and :ar both return translation or nothing), so the Arabic wording cannot be verified that way. A page needs a source that returns the Arabic text itself, or a human check against a printed collection. Do not publish from memory.
 - No Ramadan planner yet. When it is written it must not state a Ramadan start date as fact: the date comes from the official announcement each year.
 - The rotating supplication lives in `assets/dua.js` and needs no rebuild.
 
