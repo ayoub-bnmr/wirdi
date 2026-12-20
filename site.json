@@ -1,7 +1,7 @@
 {
   "name": "Wirdi",
   "tagline": "وردك اليومي: أدعية من القرآن، أذكار الصباح والمساء، وأساسيات الصلاة، مع مصدر كل دعاء.",
-  "base_url": "https://wird-al-muslim.surge.sh",
+  "base_url": "https://ayoub-bnmr.github.io/wirdi",
   "default_lang": "ar",
   "dir": "rtl",
   "publisher": "Ayoub Bnmr",
