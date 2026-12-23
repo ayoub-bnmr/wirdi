@@ -1,5 +1,5 @@
 ---
-title: الذكر اليومي: تنظيمه
+title: أذكار الصباح | الذكر اليومي: تنظيمه
 description: كيف يُنظم الذكر اليومي بحيث لا يُترك.
 slug: dhikr-yawmi
 layout: article
