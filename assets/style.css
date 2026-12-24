@@ -75,3 +75,10 @@ footer.site .small{font-size:.82rem;color:var(--muted)}
 .dua-box .src, .dua-list .src { color:#6b6357; font-size:.9rem; margin:0; }
 .dua-list { list-style:none; padding:0; }
 .dua-list li { border-bottom:1px solid #e6e0d2; padding:1rem 0; }
+
+/* حاسبة الختمة */
+#khatma label { display: block; font-size: .95rem; margin: 0 0 .8rem; }
+#khatma input { display: block; width: 100%; margin-top: .25rem; padding: .45rem .55rem; border: 1px solid #cfc6b4; border-radius: 6px; font: inherit; background: #fff; }
+#khatma-out table { width: 100%; border-collapse: collapse; }
+#khatma-out th, #khatma-out td { text-align: right; padding: .4rem 0; border-bottom: 1px solid #eee; }
+#khatma-out td { font-variant-numeric: tabular-nums; }
