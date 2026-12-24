@@ -20,7 +20,8 @@
     var daysLeft = Math.max(1, days - elapsed);
 
     var status;
-    if (diff >= 0) { status = 'راك قدام بـ ' + fmt(diff) + ' صفحة.'; }
+    if (diff === 0) { status = 'راك متعادل مع الخطة.'; }
+    else if (diff > 0) { status = 'راك قدام بـ ' + fmt(diff) + ' صفحة.'; }
     else { status = 'راك مورا بـ ' + fmt(-diff) + ' صفحة.'; }
 
     var catchUp = '';
