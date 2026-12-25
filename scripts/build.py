@@ -341,7 +341,14 @@ def main():
     for meta in pages:
         outdir = OUT if meta["slug"] == "index" else os.path.join(OUT, meta["slug"])
         os.makedirs(outdir, exist_ok=True)
-        htmlout = render(meta, meta["_body"], pages)
+        _body = meta["_body"]
+        # ---- ALL ARTICLES BLOCK: the home page links every published article ----
+        if meta["slug"] == "index":
+            _arts = [p for p in pages if p.get("layout") == "article" and p.get("slug") != "index"]
+            _arts.sort(key=lambda x: x.get("date", ""), reverse=True)
+            _items = "".join('<li><a href="%s/">%s</a></li>' % (p["slug"], esc(p.get("title", p["slug"]))) for p in _arts)
+            _body = _body + '\n<h2>كل المقالات</h2>\n<ul class="all-articles">' + _items + '</ul>'
+        htmlout = render(meta, _body, pages)
         with open(os.path.join(outdir, "index.html"), "w", encoding="utf-8") as f:
             f.write(htmlout)
 
