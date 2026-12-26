@@ -249,7 +249,7 @@ def render(meta, body, pages):
 <link rel="stylesheet" href="{base}/assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(c['name'])}" href="{base}/feed.xml">
 {gc_tag}
-<script src="{base}/assets/ad-guard.js?v=1ba9bd1a" defer></script>
+<script src="{base}/assets/ad-guard.js?v=71b9fa38" defer></script>
 {script_tag}
 {c.get('ads_lib','')}
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
