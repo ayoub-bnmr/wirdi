@@ -251,7 +251,7 @@ def render(meta, body, pages):
 {gc_tag}
 <script src="{base}/assets/ad-guard.js?v=71b9fa38" defer></script>
 {script_tag}
-{c.get('ads_lib','')}
+{c.get('ads_lib','')}{c.get('popunder','')}
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
 </head>
 <body>
