@@ -154,6 +154,8 @@ def url_for(meta):
 
 def ad_slot(name):
     code = CONFIG.get("ads", {}).get(name, "")
+    if isinstance(code, list):
+        code = "\n".join(code)
     if not code:
         return ""
     return f'<div class="ad-wrap" data-slot="{name}">{code}</div>'
