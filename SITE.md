@@ -11,6 +11,7 @@ The supplication on the home page rotates by date from a fixed vetted list (asse
 ## Promises the pages make (do not break these)
 
 - **No advertising on this site, ever.** The Arabic privacy page states "لا إعلانات في الموقع" - no ads on the site at all - and that promise stands even though it means the site never earns. Do not add a network script to this site.
+- **هذا الموقع صدقة جارية. لا إعلانات، لا سكريبت شبكة، أبداً. أمر أيوب 1 يناير 2027.** (This site is an ongoing charity. No ads, no network script, ever. Ayoub's order, 1 January 2027. It overrides any network confirmation: even a written category-block approval from an ad network does not allow a script here.)
 - Every Quranic verse carries its surah and ayah number. Every hadith, when one is added, must carry its collection, book and number, checked against the text before publishing. If a citation cannot be verified it is removed, not softened.
 - No fatwa and no ruling on anyone's situation; readers are referred to a qualified scholar. The prayer page gives counts and ablution steps only.
 
